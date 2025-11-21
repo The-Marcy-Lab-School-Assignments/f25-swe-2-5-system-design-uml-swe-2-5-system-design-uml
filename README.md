@@ -94,3 +94,10 @@ When you are done, click **Share** in the top right corner, turn on the **Sharea
 5. Keep your video concise (roughly between 5-7 minutes)
 
 6. Upload your video and add the link to the comment at the top of `system-design.md`
+
+The Lucid link:
+https://lucid.app/lucidchart/66da2d0f-8837-40a1-9279-67ce9c80ed61/edit?viewport_loc=-2178%2C-631%2C2038%2C1008%2C0_0&invitationId=inv_5fb91ad9-b88c-423d-af33-b175505c083e
+
+The loom link: 
+https://www.loom.com/share/9160b45a45bb46f298f01a9e12d3b30f
+
